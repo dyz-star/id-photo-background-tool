@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.build-deps/
+.build/
+build/
+dist/
+release/
+output/
+gui-check*
+exe-check*
+*.spec
+.ops/
+*.log
+*.zip
+.venv/
+*.egg-info/
